@@ -1,0 +1,30 @@
+.spacing-line {
+  position: fixed;
+  width: 2px;
+  pointer-events: none;
+  z-index: 2147483647;
+}
+
+.spacing-red {
+  background: #ef4444;
+}
+
+.spacing-green {
+  background: #22c55e;
+}
+
+.spacing-yellow {
+  background: #eab308;
+}
+
+.spacing-tooltip {
+  position: fixed;
+  background: #111827;
+  color: #ffffff;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 2147483647;
+}

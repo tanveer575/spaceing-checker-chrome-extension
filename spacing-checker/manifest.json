@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Web Spacing Checker",
+  "version": "0.1",
+  "description": "Visual spacing checker for margins and padding",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
